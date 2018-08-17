@@ -22,7 +22,7 @@ Sheets for specification data entry are colored, and related sheets share the sa
 * "User roles"
 
 ## The “Diagrams” and “Behat” Sheets
-The two gray colored sheets at the end dynamically generate PlantUML diagram markup and Gherkin for Behat tests, respectively. The “Diagrams” sheet has links to PlantUML implementations for converting the markup to graphics that can be stored in the codebase or supplementary documentation if desired. Gherkin depends on our Open Source Behat contexts.
+The two gray colored sheets at the end dynamically generate PlantUML diagram markup and Gherkin for Behat tests, respectively. The “Diagrams” sheet has links to PlantUML implementations for converting the markup to graphics that can be stored in the codebase or supplementary documentation if desired. Gherkin depends on [our Open Source Behat contexts](https://packagist.org/packages/acquia/drupal-spec-tool).
 
 ## The Hidden Sheets
 Several infrequently used or “under the hood” sheets are hidden and can be accessed from the “View” menu under “Hidden sheets”:
