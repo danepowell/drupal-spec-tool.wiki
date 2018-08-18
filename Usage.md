@@ -44,7 +44,7 @@ When done specifying a round of changes, freeze the specification again. In case
 ### Editing the Sheets
 You will build out your content model by editing the provided Google Sheets, especially the Bundles and Fields sheets. For the best experience, always follow this process when editing sheets:
 * When adding new bundles or fields, it's best to use the blank rows at the end of the spreadsheet rather than inserting new rows higher up. This prevents conditional formatting from breaking.
-* After adding or editing bundles or fields, sort the sheet by a consistent column such as "Bundle". This ensures that Behat tests are generated in a consistent order, making Pull Requests cleaner.
+* After adding or editing bundles or fields, sort the sheet by a consistent column such as "Bundle". This ensures that Behat tests are generated in a consistent order, making Pull Requests cleaner. (editors note: should we open an issue to automatically alphabetize Behat tests?)
 * Do not reorder rows by dragging and dropping them. This can break the conditional formatting and some column values. (https://github.com/acquia/drupal-spec-tool/issues/19)
 * When using the generated Behat tests, ensure your text editor does not modify whitespace. Using consistent whitespace makes Pull Requests cleaner and easier to review.
 
