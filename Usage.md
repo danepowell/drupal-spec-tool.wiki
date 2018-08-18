@@ -29,10 +29,24 @@ Rare is the content model that suffers no change over time. More likely, require
 
 To begin with, never implement changes without first updating the specification. As they say, the only thing worse than no documentation is incorrect documentation. Let slip the first indication that the process isn’t respected or the specification doesn’t matter and [it’s only a matter of time before you find it on the street, looted and burned](https://blog.codinghorror.com/the-broken-window-theory/).
 
-Specify additions to the content model just as in initial discovery, by adding new rows.
+Specify additions to the content model just as in initial discovery, by adding new rows. Remember, always make change to the "current" version of the spreadsheet first, then cut a new version. Never modify a "frozen" version of the sheet.
 
-For each modification, change the “X” (status) cell to “c” for “Changed since implemented” and update the other cells as appropriate. Make it easier for the implementer to identify the change by calling it out in a note on the “X” cell, e.g., “Changed to required” or “Changed form widget”.
+For each modification, change the “X” (status) cell to “c” for “Changed since implemented” and update the other cells as appropriate. Make it easier for the implementer to identify the change by calling it out in a note on the “X” cell, e.g., “Changed to required” or “Changed form widget”. You can also highlight the changed column using a text background color.
 
 To specify a removal, change the “X” (status) cell to “d” for “To be deleted”. (If you just delete the row from the sheet, there will be nothing to tell the implementer to make the change!)
 
 When done specifying a round of changes, freeze the specification again. In case your content model is large, there’s a “To-do” [filter view](https://support.google.com/docs/answer/3540681?co=GENIE.Platform%3DDesktop&hl=en) that will temporarily restrict the display to only rows that still need to be implemented without affecting others’ view of the sheet. Other than that, the implementation process is identical. Rinse and repeat.
+
+## General usage tips
+
+### Editing the Sheets
+You will build out your content model by editing the provided Google Sheets, especially the Bundles and Fields sheets. For the best experience, always follow this process when editing sheets:
+* When adding new bundles or fields, it's best to use the blank rows at the end of the spreadsheet rather than inserting new rows higher up. This prevents conditional formatting from breaking.
+* After adding or editing bundles or fields, sort the sheet by a consistent column such as "Bundle". This ensures that Behat tests are generated in a consistent order, making Pull Requests cleaner.
+* Do not reorder rows by dragging and dropping them. This can break the conditional formatting and some column values. (https://github.com/acquia/drupal-spec-tool/issues/19)
+* When using the generated Behat tests, ensure your text editor does not modify whitespace. Using consistent whitespace makes Pull Requests cleaner and easier to review.
+
+### Collaboration and sharing
+In general, we've found that it's best to have a single person who is responsible for the content specification and authorized to edit the content spec spreadsheets. Of course, everyone on the team should be able to _view_ the spreadsheets.
+
+For certain team structures, it might make sense to allow more than one individual to edit the current version of the spreadsheet, but grant this access carefully, and consider the overhead in managing a more complex permissions model as well as the potential for chaos. We really recommend that you stick to just one content model manager :)
