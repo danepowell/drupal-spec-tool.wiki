@@ -49,6 +49,6 @@ You will build out your content model by editing the provided Google Sheets, esp
 * When using the generated Behat tests, ensure your text editor does not modify whitespace. Using consistent whitespace makes Pull Requests cleaner and easier to review.
 
 ### Collaboration and sharing
-In general, we've found that it's best to have a single person who is responsible for the content specification and authorized to edit the content spec spreadsheets. Of course, everyone on the team should be able to _view_ the spreadsheets.
+In general, we've found that it's best to designate a single person who is responsible for the content specification and authorized to edit the content spec spreadsheets. Of course, everyone on the team should be able to _view_ the spreadsheets.
 
 For certain team structures, it might make sense to allow more than one individual to edit the current version of the spreadsheet, but grant this access carefully, and consider the overhead in managing a more complex permissions model as well as the potential for chaos. We really recommend that you stick to just one content model manager :)
