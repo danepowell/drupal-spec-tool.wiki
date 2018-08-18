@@ -1,5 +1,7 @@
 A tool is a dead artifact without a corresponding process. With compliments to Eric Clapton, [it’s in the way that you use it](https://youtu.be/A76yaNTY724). ;)
 
+This page documents common workflows for using the spec tool in specific project stages, as well as general tips for usage at the end.
+
 ## Initial Discovery
 The first use of the tool is in the early elicitation of requirements. The first client conversations intended to yield a list of content types, even for the purpose of estimation, should be guided by the tool to avoid surprise discoveries later on.
 
