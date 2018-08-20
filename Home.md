@@ -1,4 +1,4 @@
-This wiki provides general information on the Drupal Spec Tools, details on the design and features, and instructions for use.
+This wiki provides general information on the Drupal Spec Tool, details on the design and features, and instructions for use.
 
 To navigate the wiki, use the links to the right. Why not start with the [overview](https://github.com/danepowell/drupal-spec-tool/wiki/Overview)?
 
